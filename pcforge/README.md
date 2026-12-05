@@ -10,8 +10,8 @@ Projeto inicial funcional para montagem de PCs e verificação de compatibilidad
 5. Executa `npm run dev`
 6. Abre o endereço local indicado pelo Vite.
 
-## Publicar gratuitamente
-Podes publicar o frontend no Cloudflare Pages ou GitHub Pages. Para publicação automática, coloca o projeto num repositório GitHub e liga-o ao Cloudflare Pages (build: `npm run build`, diretório: `dist`).
+## Autor
+Ricardo Pinto
 
 ## Limitações importantes desta versão
 - O catálogo contém exemplos demonstrativos, não um inventário de mercado atualizado.
